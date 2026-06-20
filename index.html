@@ -1,0 +1,477 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Портфолио — мои проекты</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Onest:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="header">
+      <a href="#" class="logo">DEV<span>folio</span></a>
+      <nav class="nav" id="nav">
+        <a href="#intro">О проекте</a>
+        <a href="#base-kir">Base Kir</a>
+        <a href="#creative">Интерактив</a>
+        <a href="#cmd">Web CMD</a>
+        <a href="#fullstack">Full-stack</a>
+        <a
+          href="http://111.88.159.104"
+          class="nav__gym"
+          target="_blank"
+          rel="noopener"
+          >GymTeam</a
+        >
+      </nav>
+      <div class="header__actions">
+        <a
+          href="http://111.88.159.104"
+          class="btn btn--gym"
+          target="_blank"
+          rel="noopener"
+          >Открыть GymTeam</a
+        >
+        <button class="btn btn--ghost" id="contactBtn">Связаться</button>
+      </div>
+      <button class="burger" id="burgerBtn" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="intro">
+        <div class="hero__content reveal">
+          <p class="hero__tag">Тестовое задание → портфолио</p>
+          <h1>Не один проект,<br />а <em>целая коллекция</em></h1>
+          <p class="hero__text">
+            В задании было сказано показать самый мощный проект, но поскольку их
+            у меня много, я решил сделать новый лэндинг, в котором расписываю,
+            чем каждый мой проект был особенный. Отмечаю, где код писался
+            вручную, а где использовался vibe-код.
+          </p>
+          <div class="hero__actions">
+            <a href="#base-kir" class="btn btn--primary">Смотреть работы</a>
+            <a
+              href="http://111.88.159.104"
+              class="btn btn--gym btn--gym--lg"
+              target="_blank"
+              rel="noopener"
+              >Открыть GymTeam</a
+            >
+            <button class="btn btn--outline" id="aboutPopupBtn">
+              Почему так?
+            </button>
+          </div>
+        </div>
+        <div class="hero__visual reveal reveal--delay">
+          <div
+            class="hero__carousel slider"
+            id="heroSlider"
+            data-autoplay="3000"
+          >
+            <div class="viewport">
+              <div class="track">
+                <img
+                  src="images/previews/neon.webp"
+                  data-gif="images/neon.gif"
+                  data-gif-immediate="true"
+                  data-gallery="projects"
+                  alt="Neon — интерактивная страница"
+                  class="lightbox-trigger"
+                  data-lightbox
+                />
+                <img
+                  src="images/previews/steam.webp"
+                  data-gif="images/steam.gif"
+                  data-gallery="projects"
+                  alt="Steam — клон интерфейса"
+                  class="lightbox-trigger"
+                  data-lightbox
+                />
+                <img
+                  src="images/previews/аврора.webp"
+                  data-gif="images/аврора.gif"
+                  data-gallery="projects"
+                  alt="Аврора — страница о кошке"
+                  class="lightbox-trigger"
+                  data-lightbox
+                />
+              </div>
+            </div>
+            <button class="slider-btn prev" aria-label="Назад">←</button>
+            <button class="slider-btn next" aria-label="Вперёд">→</button>
+            <div class="slider-dots"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Base Kir -->
+      <section class="section section--skew" id="base-kir">
+        <div class="section__inner">
+          <header class="section__header reveal">
+            <span class="section__num">01</span>
+            <h2>Base Kir — базовые UI-паттерны</h2>
+            <p>
+              Лэндинг-витрина фундаментальных интерактивных элементов. Каждый
+              блок — самостоятельный паттерн, который потом переиспользуется в
+              других проектах.
+            </p>
+          </header>
+          <div class="split reveal">
+            <div class="split__text">
+              <span class="badge badge--manual"
+                >Без ИИ · ручная разработка</span
+              >
+              <h3>Что внутри</h3>
+              <p>
+                Демонстрационная страница, где я собрал image picker, обработку
+                клавиатуры, аккордеон и cursor stalker — эффект, при котором
+                элементы «следят» за курсором. Всё написано с нуля, без
+                vibe-кода: так я показываю, что понимаю DOM-события,
+                CSS-трансформы и работу с состоянием интерфейса.
+              </p>
+              <div class="accordion" id="baseKirAccordion">
+                <div class="accordion-item">
+                  <button class="accordion-header">Image picker</button>
+                  <div class="accordion-panel">
+                    <p>
+                      Главное изображение + миниатюры. Клик по превью меняет
+                      основной кадр — паттерн из e-commerce и галерей.
+                    </p>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <button class="accordion-header">Key listener</button>
+                  <div class="accordion-panel">
+                    <p>
+                      Горячие клавиши и навигация с клавиатуры. Escape закрывает
+                      модалки, стрелки листают слайды.
+                    </p>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <button class="accordion-header">Cursor stalker</button>
+                  <div class="accordion-panel">
+                    <p>
+                      Элементы реагируют на положение курсора — лёгкий parallax
+                      и повороты без тяжёлых библиотек.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="split__media">
+              <div class="project-media">
+                <img
+                  src="images/previews/base_kir.webp"
+                  data-gif="images/base_kir.gif"
+                  data-gif-duration="13880"
+                  data-gallery="projects"
+                  alt="Base Kir — демо image picker, accordion и cursor stalker"
+                  class="lightbox-trigger"
+                  data-lightbox
+                />
+              </div>
+              <p class="hint">Клик — увеличить в lightbox</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Creative / Interactive pages -->
+      <section class="section" id="creative">
+        <div class="section__inner">
+          <header class="section__header reveal">
+            <span class="section__num">02</span>
+            <h2>Интерактивные страницы</h2>
+            <p>
+              Небольшие одностраничники, где главное — анимация, отклик на
+              действия пользователя и нестандартная подача. Все три — ручная
+              работа, без vibe-кода.
+            </p>
+          </header>
+          <div class="cards-grid reveal">
+            <article class="card">
+              <div class="card__img-wrap card__img-wrap--gif">
+                <img
+                  src="images/previews/neon.webp"
+                  data-gif="images/neon.gif"
+                  data-gallery="projects"
+                  alt="Neon — неоновая анимация и карусель"
+                  class="lightbox-trigger"
+                  data-lightbox
+                />
+              </div>
+              <div class="card__body">
+                <span class="badge badge--manual">Без ИИ</span>
+                <h3>Neon</h3>
+                <p>
+                  Компактная страница с неоновой эстетикой: кастомная карусель и
+                  плавное слежение элементов за курсором. Эксперимент с
+                  motion-дизайном на чистом CSS и JS.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card__img-wrap card__img-wrap--gif">
+                <img
+                  src="images/previews/steam.webp"
+                  data-gif="images/steam.gif"
+                  data-gallery="projects"
+                  alt="Steam — упрощённый клон магазина"
+                  class="lightbox-trigger"
+                  data-lightbox
+                />
+              </div>
+              <div class="card__body">
+                <span class="badge badge--manual">Без ИИ</span>
+                <h3>Steam</h3>
+                <p>
+                  Упрощённая реализация витрины Steam: карточки игр, сетка,
+                  hover-состояния. Задача — повторить сложный коммерческий
+                  layout своими руками и разобраться в его структуре.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card__img-wrap card__img-wrap--gif">
+                <img
+                  src="images/previews/аврора.webp"
+                  data-gif="images/аврора.gif"
+                  data-gallery="projects"
+                  alt="Аврора — страница о кошке"
+                  class="lightbox-trigger"
+                  data-lightbox
+                />
+              </div>
+              <div class="card__body">
+                <span class="badge badge--manual">Без ИИ</span>
+                <h3>Аврора</h3>
+                <p>
+                  Одностраничник о кошке Авроре: много микроанимаций, пасхалок и
+                  необычных блоков. Pet-проект, где можно было не экономить на
+                  креативе — всё кодил сам.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Web CMD -->
+      <section class="section section--dark" id="cmd">
+        <div class="section__inner">
+          <header class="section__header reveal">
+            <span class="section__num">03</span>
+            <h2>Web CMD — терминал в браузере</h2>
+            <p>
+              Учебный проект для студентов: наглядная имитация командной строки
+              прямо в вебе.
+            </p>
+          </header>
+          <div class="split split--reverse reveal">
+            <div class="split__media">
+              <div class="project-media">
+                <img
+                  src="images/previews/cmd.webp"
+                  data-gif="images/cmd.gif"
+                  data-gallery="projects"
+                  alt="Web CMD — терминал в браузере"
+                  class="lightbox-trigger"
+                  data-lightbox
+                />
+              </div>
+              <p class="hint">Клик — увеличить в lightbox</p>
+            </div>
+            <div class="split__text">
+              <span class="badge badge--manual">Без ИИ · учебный проект</span>
+              <h3>Зачем это нужно</h3>
+              <p>
+                Показывал студентам, как устроен терминал: ввод команд, история,
+                вывод, базовые операции. Написано полностью вручную — без
+                vibe-кода, потому что важно было объяснить каждый механизм и
+                дать рабочий пример для разбора на занятии.
+              </p>
+              <ul class="feature-list">
+                <li>Эмуляция prompt и ввода с клавиатуры</li>
+                <li>Набор встроенных команд для демонстрации</li>
+                <li>История команд и скролл вывода</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full-stack -->
+      <section class="section section--accent" id="fullstack">
+        <div class="section__inner">
+          <header class="section__header reveal">
+            <span class="section__num">04</span>
+            <h2>Full-stack приложения</h2>
+            <p>
+              Не только лэндинги — проекты с бэкендом, базой данных и
+              полноценной логикой.
+            </p>
+          </header>
+
+          <article class="project-feature reveal">
+            <div class="project-feature__badge">Свой код</div>
+            <div class="project-feature__grid">
+              <div class="project-feature__info">
+                <span class="badge badge--manual">Без ИИ · Django + React</span>
+                <h3>БукБук — интернет-магазин книг</h3>
+                <p>
+                  Полноценный магазин: каталог, корзина, авторизация. Фронтенд
+                  на React, бэкенд на Django REST. Архитектуру, модели данных и
+                  API проектировал сам — это не vibe-код, а рабочий pet-commerce
+                  с реальной структурой.
+                </p>
+                <ul class="feature-list feature-list--compact">
+                  <li>React: компоненты, роутинг, работа с API</li>
+                  <li>Django: модели, views, аутентификация</li>
+                  <li>Каталог книг, фильтры, корзина</li>
+                </ul>
+              </div>
+              <div class="project-feature__gallery">
+                <div class="project-media project-media--static">
+                  <img
+                    src="images/previews/букбук.webp"
+                    data-full="images/букбук.png"
+                    data-gallery="projects"
+                    alt="БукБук — интернет-магазин книг"
+                    class="lightbox-trigger"
+                    data-lightbox
+                  />
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="project-feature project-feature--gym reveal"
+            style="margin-top: 2rem"
+          >
+            <div class="project-feature__badge project-feature__badge--ai">
+              Флагман · Vibe-код
+            </div>
+            <div class="project-feature__grid">
+              <div class="project-feature__info">
+                <span class="badge badge--ai">С помощью ИИ</span>
+                <h3>GymTeam — заявки на занятия</h3>
+                <p>
+                  React + Express для тренажёрного зала: регистрация, личный
+                  кабинет, заявки на тренировки и админ-панель. Собран с помощью
+                  vibe-кода в рамках тестового задания — но структура
+                  осмысленная: JWT, роли, CRUD.
+                </p>
+                <ul class="feature-list feature-list--compact">
+                  <li>JWT-авторизация и роли (user / admin)</li>
+                  <li>CRUD заявок: дата, тип занятия, комментарий</li>
+                  <li>Админ-панель: смена статусов заявок</li>
+                </ul>
+                <a
+                  href="http://111.88.159.104"
+                  class="btn btn--gym btn--gym--lg"
+                  target="_blank"
+                  rel="noopener"
+                  >Открыть GymTeam →</a
+                >
+              </div>
+              <div class="project-feature__info project-feature__gym-aside">
+                <p>
+                  Full-stack приложение из этого портфолио — показывает, что я
+                  умею не только лэндинги.
+                </p>
+                <p class="must-watch">⚡️ ОБЯЗАТЕЛЬНО К ПРОСМОТРУ! ⚡️</p>
+                <p class="project-feature__note">
+                  Этот лэндинг тоже на vibe-коде, но карусель, lightbox и popup
+                  — мои MVP-шаблоны без ИИ.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__legend">
+        <span class="badge badge--manual">Без ИИ</span> — кодил сам
+        &nbsp;·&nbsp; <span class="badge badge--ai">Vibe-код</span> — с помощью
+        ИИ
+      </p>
+      <p class="footer__year">2026</p>
+    </footer>
+
+    <!-- Popup: Contact -->
+    <div
+      id="popup"
+      class="popup"
+      role="dialog"
+      aria-labelledby="popupTitle"
+      aria-hidden="true"
+    >
+      <button class="popup__close" id="popupClose" aria-label="Закрыть">
+        &times;
+      </button>
+      <h3 id="popupTitle">Связаться</h3>
+      <p>Оставьте контакт — отвечу в течение дня.</p>
+      <form class="popup__form" id="contactForm">
+        <input type="text" placeholder="Имя" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Сообщение" rows="3"></textarea>
+        <button type="submit" class="btn btn--primary">Отправить</button>
+      </form>
+    </div>
+
+    <!-- Popup: About -->
+    <div id="aboutPopup" class="popup" role="dialog" aria-hidden="true">
+      <button class="popup__close" data-popup-close="aboutPopup">
+        &times;
+      </button>
+      <h3>Почему портфолио, а не один проект?</h3>
+      <p>
+        Один «самый мощный» проект не передаёт диапазон навыков. Base Kir и
+        БукБук — ручная работа, GymTeam и этот лэндинг — vibe-код. Так видно и
+        опыт, и честность: я умею кодить сам, а ИИ использую там, где это
+        ускоряет рутину.
+      </p>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">
+        &times;
+      </button>
+      <button
+        class="lightbox__nav lightbox__nav--prev"
+        id="lightboxPrev"
+        aria-label="Предыдущее"
+        hidden
+      >
+        &larr;
+      </button>
+      <button
+        class="lightbox__nav lightbox__nav--next"
+        id="lightboxNext"
+        aria-label="Следующее"
+        hidden
+      >
+        &rarr;
+      </button>
+      <span class="lightbox__counter" id="lightboxCounter" hidden></span>
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
